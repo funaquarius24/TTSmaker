@@ -1,0 +1,15 @@
+{
+  "scenes": [
+    {
+      "name": "The Arrival",
+      "text": "The train hissed to a stop, and for a moment nobody on the platform moved. Then the doors slid open, and a single passenger stepped out into the fog.",
+      "instructions": "Narrate in a calm, suspenseful voice, slowly."
+    },
+    {
+      "name": "The Letter",
+      "text": "She held the envelope up to the streetlight. Her name was written on the front in ink that had not quite dried.",
+      "voice": "nova",
+      "speed": 1.1
+    }
+  ]
+}

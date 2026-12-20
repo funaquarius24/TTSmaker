@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Generated audio output
+output/
+*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local scenes config
+scenes.json
